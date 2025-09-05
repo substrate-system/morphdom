@@ -17,6 +17,10 @@ The transformation is done in a single pass of both the original DOM tree and th
 
 Support for diffing the real DOM with a virtual DOM was introduced in `v2.1.0`. Virtual DOM nodes are expected to implement the minimal subset of the real DOM API required by `morphdom` and virtual DOM nodes are automatically upgraded real DOM nodes if they need to be moved into the real DOM. For more details, please see: [docs/virtual-dom.md](./docs/virtual-dom.md).
 
+# Fork
+
+This is a fork of [patrick-steele-idem/morphdom/](https://github.com/patrick-steele-idem/morphdom/).
+
 # Usage
 
 First install the module into your project:
