@@ -31,7 +31,9 @@
     "mocha-chrome": "node test/mocha-headless/run.js",
     "mocha-chrome-run": "mocha-chrome ./test/mocha-headless/generated/test-page.html",
     "prepublish": "npm run build",
-    "start": "node examples/server.js"
+    "start": "node examples/server.js",
+    "preversion": "npm run lint",
+    "postversion": "git push --follow-tags && npm publish"
   },
   "author": "Patrick Steele-Idem <pnidem@gmail.com>",
   "license": "MIT",
